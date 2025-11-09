@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+*, *:before,*:after{
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+nav,footer,header,aside{display: block;}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-size: 100%;
+    line-height: 1;
+    font-size: 14px;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* body {
+  padding: 16px;
+} */
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: unset;
+  color: inherit;
+}
+
+.header-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 16px 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.contact-info {
+  margin-left: 34px;
+}
+
+.contact-info p {
+  font-weight: 600;
+  font-size: 24px;
+  color: #000000;
+}
+
+.contact-info span {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.social-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.header-menu {
+  background-color: #00AFCC;
+  padding: 14px 16px;
+
+}
+
+.header-menu ul {
+  display: flex;
+  align-items: stretch;
+}
+
+.header-menu ul li {
+  margin-left: 50px;
+  font-size: 20px;
+  color: #FFFFFF;
+}
+
+.header-menu ul li:first-child {
+  margin-left: 0;
+}
+
+.header-menu ul li:last-child {
+  margin-left: auto;
+  position: relative;
+  padding-left: 16px;
+}
+
+.header-menu ul li:last-child::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -14px;
+  bottom: -14px; /* растягиваем на всю высоту */
+  width: 2px;
+  background-color: #fff;
+
+}
+
+.slider {
+  background-image: url("../icons/slider-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 38px 16px 45px;
+  display: flex;
+}
+
+.slider-merch {
+  max-width: 570px;
+}
+
+.slider-merch img {
+  width: 100%;
+}
